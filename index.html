@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FleetMilne — Aura Sites High-Performance Concept</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #0A0D14; /* Precision Dark Corporate Base */
+            color: #F4F5F6;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        /* Sleek Corporate Navigation */
+        nav {
+            width: 100%;
+            padding: 35px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #161F2E;
+        }
+
+        .nav-logo {
+            font-weight: 800;
+            font-size: 1.3rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .nav-logo span {
+            color: #D71920; /* FleetMilne Signature Brand Red Accent */
+            font-weight: 300;
+        }
+
+        .perf-badge {
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #8A99AD;
+            background: #111722;
+            border: 1px solid #1E2B3E;
+            padding: 8px 16px;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+
+        /* Split-Screen Asset Layout */
+        .hero-container {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            min-height: calc(100vh - 100px);
+            padding: 0 6%;
+            gap: 6%;
+            align-items: center;
+        }
+
+        .hero-content {
+            max-width: 600px;
+        }
+
+        .context-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: #D71920; /* Brand Red */
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .main-headline {
+            font-size: 3.2rem;
+            font-weight: 700;
+            line-height: 1.15;
+            margin-bottom: 24px;
+            letter-spacing: -0.5px;
+            color: #FFFFFF;
+        }
+
+        .sub-text {
+            font-size: 1.05rem;
+            line-height: 1.65;
+            color: #8A99AD;
+            margin-bottom: 35px;
+        }
+
+        /* Clean UX Custom Search Component */
+        .search-container {
+            background: #111722;
+            border: 1px solid #1E2B3E;
+            padding: 8px;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+        }
+
+        .search-input {
+            flex: 1;
+            background: transparent;
+            border: none;
+            padding: 12px;
+            color: #FFFFFF;
+            font-size: 0.95rem;
+            outline: none;
+        }
+
+        .search-input::placeholder {
+            color: #495A70;
+        }
+
+        .search-submit-btn {
+            background-color: #D71920; /* Brand Red Button */
+            color: #FFFFFF;
+            border: none;
+            padding: 14px 28px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+
+        .search-submit-btn:hover {
+            background-color: #BA1218; /* Darker Red on Hover */
+        }
+
+        /* Premium Architecture Showcase Window */
+        .visual-showcase {
+            position: relative;
+            height: 70vh;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid #1E2B3E;
+        }
+
+        .visual-showcase img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Strategic Technical Analysis Section */
+        .tech-brief {
+            background-color: #06090E;
+            padding: 90px 6%;
+            border-top: 1px solid #161F2E;
+        }
+
+        .brief-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 8%;
+            max-width: 1200px;
+        }
+
+        .brief-heading {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #FFFFFF;
+            line-height: 1.3;
+        }
+
+        .brief-heading span {
+            color: #D71920; /* Brand Red */
+        }
+
+        .brief-body p {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            color: #8A99AD;
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 968px) {
+            .hero-container { grid-template-columns: 1fr; padding: 60px 6%; gap: 40px; }
+            .visual-showcase { height: 45vh; }
+            .main-headline { font-size: 2.5rem; }
+            .search-container { flex-direction: column; align-items: stretch; padding: 16px; }
+            .brief-grid { grid-template-columns: 1fr; gap: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-logo">Fleet<span>Milne</span></div>
+        <div class="perf-badge">Aura Sites // Core Web Vitals Lab</div>
+    </nav>
+
+    <main class="hero-container">
+        <div class="hero-content">
+            <p class="context-label">Colmore Row Asset Optimization</p>
+            <h1 class="main-headline">Bespoke property search, engineered for speed.</h1>
+            <p class="sub-text">
+                Managing over 2,000 premium city-centre properties requires robust internal software. However, generic database plugins create significant client-side latency. This concept showcases how decoupling the front-end interface preserves a seamless, premium search experience for high-intent landlords and BTR funds.
+            </p>
+
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Search luxury city centre apartments...">
+                <button class="search-submit-btn">Search Now</button>
+            </div>
+        </div>
+
+        <div class="visual-showcase">
+            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1000&q=80" alt="Birmingham City Centre Premium Apartment Architecture">
+        </div>
+    </main>
+
+    <section class="tech-brief">
+        <div class="brief-grid">
+            <h2 class="brief-heading">The Technical <span>Intention</span></h2>
+            <div class="brief-body">
+                <p><strong>The Bottleneck:</strong> Traditional estate agency portals funnel heavy database requests directly into the client’s browser window during a standard query. This results in heavy scripts, layout shifts, and critical rendering delays—especially on mobile devices.</p>
+                <p><strong>The Strategy:</strong> This lightweight concept eliminates unoptimized code. By building a clean, modern architecture, the digital experience mirrors the elite service found at your Colmore Row headquarters, ensuring prospective property investors stay engaged from the very first click.</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
